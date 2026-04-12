@@ -1,0 +1,23 @@
+{
+  "levels": [
+    { "level": 1, "requiredEXP": 1500 },
+    { "level": 2, "requiredEXP": 3412 },
+    { "level": 3, "requiredEXP": 5732 },
+    { "level": 4, "requiredEXP": 8404 },
+    { "level": 5, "requiredEXP": 11392 },
+    { "level": 6, "requiredEXP": 14670 },
+    { "level": 7, "requiredEXP": 18214 },
+    { "level": 8, "requiredEXP": 22008 },
+    { "level": 9, "requiredEXP": 26040 },
+    { "level": 10, "requiredEXP": 30300 },
+    { "level": 11, "requiredEXP": 34777 },
+    { "level": 12, "requiredEXP": 39461 },
+    { "level": 13, "requiredEXP": 44344 },
+    { "level": 14, "requiredEXP": 49421 },
+    { "level": 15, "requiredEXP": 54683 },
+    { "level": 20, "requiredEXP": 82900 },
+    { "level": 30, "requiredEXP": 163500 },
+    { "level": 40, "requiredEXP": 270800 },
+    { "level": 50, "requiredEXP": 403000 }
+  ]
+}

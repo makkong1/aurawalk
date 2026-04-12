@@ -1,0 +1,8 @@
+{
+  "stage": 3,
+  "status": "in_progress",
+  "date": "2026-04-12",
+  "current_layer": "data",
+  "completed_tasks": ["task_0_scaffold"],
+  "next_task": "Task 1: SwiftData Models"
+}
