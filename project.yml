@@ -1,0 +1,72 @@
+name: AuraWalk
+options:
+  bundleIdPrefix: com.aurawk
+  deploymentTarget:
+    iOS: "17.2"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+
+packages:
+  Lottie:
+    url: https://github.com/airbnb/lottie-ios
+    from: 5.0.0
+
+settings:
+  base:
+    SWIFT_VERSION: 6.0
+    DEVELOPMENT_TEAM: ""
+
+targets:
+  AuraWalk:
+    type: application
+    platform: iOS
+    sources:
+      - path: AuraWalk
+    resources:
+      - path: AuraWalk/Resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aurawk.app
+        INFOPLIST_FILE: AuraWalk/Info.plist
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1"
+    dependencies:
+      - package: Lottie
+      - target: AuraWalkWidget
+        embed: false
+    entitlements:
+      path: AuraWalk/AuraWalk.entitlements
+    capabilities:
+      healthKit: {}
+      appGroups:
+        groups:
+          - group.com.aurawk.shared
+
+  AuraWalkWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: AuraWalkWidget
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aurawk.app.widget
+        INFOPLIST_FILE: AuraWalkWidget/Info.plist
+        CODE_SIGN_STYLE: Automatic
+    entitlements:
+      path: AuraWalkWidget/AuraWalkWidget.entitlements
+    capabilities:
+      appGroups:
+        groups:
+          - group.com.aurawk.shared
+
+  AuraWalkTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: AuraWalkTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.aurawk.app.tests
+    dependencies:
+      - target: AuraWalk
