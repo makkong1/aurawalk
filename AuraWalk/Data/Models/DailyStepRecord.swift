@@ -4,8 +4,8 @@ import Foundation
 
 @Model
 final class DailyStepRecord {
-    var id: UUID
-    var date: Date
+    @Attribute(.unique) var id: UUID
+    @Attribute(.unique) var date: Date
     var steps: Int
     var earnedEXP: Int
     var milestoneBonus: Int

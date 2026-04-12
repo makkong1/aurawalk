@@ -4,7 +4,7 @@ import Foundation
 
 @Model
 final class CharacterState {
-    var id: UUID
+    @Attribute(.unique) var id: UUID
     var name: String
     var level: Int
     var currentEXP: Int

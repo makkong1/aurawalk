@@ -4,7 +4,7 @@ import Foundation
 
 @Model
 final class LevelUpHistory {
-    var id: UUID
+    @Attribute(.unique) var id: UUID
     var fromLevel: Int
     var toLevel: Int
     var evolutionStage: Int
