@@ -1,3 +1,4 @@
+// AuraWalk/Data/Sources/WidgetSharedData.swift
 import Foundation
 
 struct WidgetSharedData: Codable {
@@ -11,8 +12,12 @@ struct WidgetSharedData: Codable {
     static let appGroupID = "group.com.aurawk.shared"
     static let userDefaultsKey = "widgetSharedData"
 
+    private static func defaults() -> UserDefaults {
+        UserDefaults(suiteName: appGroupID) ?? .standard
+    }
+
     static func load() -> WidgetSharedData {
-        let defaults = UserDefaults(suiteName: appGroupID)!
+        let defaults = defaults()
         guard let data = defaults.data(forKey: userDefaultsKey),
               let decoded = try? JSONDecoder().decode(WidgetSharedData.self, from: data) else {
             return WidgetSharedData(
@@ -24,7 +29,7 @@ struct WidgetSharedData: Codable {
     }
 
     func save() {
-        let defaults = UserDefaults(suiteName: Self.appGroupID)!
+        let defaults = Self.defaults()
         if let encoded = try? JSONEncoder().encode(self) {
             defaults.set(encoded, forKey: Self.userDefaultsKey)
         }

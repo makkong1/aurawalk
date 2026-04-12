@@ -1,9 +1,11 @@
+// AuraWalk/Data/Sources/HealthKitSource.swift
 import HealthKit
 import Foundation
 
 final class HealthKitSource {
     private let store = HKHealthStore()
     private let stepType = HKQuantityType(.stepCount)
+    private(set) var isAuthorized: Bool = false
 
     // MARK: - Authorization
 
@@ -12,15 +14,15 @@ final class HealthKitSource {
             throw HealthKitError.notAvailable
         }
         try await store.requestAuthorization(toShare: [], read: [stepType])
-    }
-
-    var isAuthorized: Bool {
-        store.authorizationStatus(for: stepType) == .sharingAuthorized
+        isAuthorized = true
     }
 
     // MARK: - Step Queries
 
     func fetchSteps(for date: Date) async throws -> Int {
+        guard HKHealthStore.isHealthDataAvailable() else {
+            throw HealthKitError.notAvailable
+        }
         let calendar = Calendar.current
         let start = calendar.startOfDay(for: date)
         let end = calendar.date(byAdding: .day, value: 1, to: start)!
@@ -51,11 +53,14 @@ final class HealthKitSource {
         }
         store.execute(query)
 
-        store.enableBackgroundDelivery(for: stepType, frequency: .hourly) { _, _ in }
+        store.enableBackgroundDelivery(for: stepType, frequency: .hourly) { success, error in
+            if !success, let error {
+                print("[HealthKitSource] Background delivery registration failed: \(error.localizedDescription)")
+            }
+        }
     }
 }
 
 enum HealthKitError: Error {
     case notAvailable
-    case unauthorized
 }
