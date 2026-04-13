@@ -2,6 +2,7 @@
 import Observation
 import SwiftUI
 import WidgetKit
+import StoreKit
 
 @Observable
 final class HomeViewModel {
@@ -10,6 +11,7 @@ final class HomeViewModel {
     var todaySteps: Int = 0
     var isLoading: Bool = false
     var showLevelUp: Bool = false
+    var showPremiumGate: Bool = false
     var levelUpResult: LevelUpResult?
     var errorMessage: String?
 
@@ -60,6 +62,16 @@ final class HomeViewModel {
 
     private func processEXP() async {
         guard let character else { return }
+
+        // 레벨 10 이상은 프리미엄 전용 (무료 유저는 게이트 표시)
+        if character.level >= 10 {
+            let isPremium = await checkPremiumStatus()
+            if !isPremium {
+                showPremiumGate = true
+                return
+            }
+        }
+
         let streak = character.streakDays
         let newEXP = expEngine.calculateEXP(steps: todaySteps, streak: streak)
         character.currentEXP = newEXP
@@ -85,6 +97,13 @@ final class HomeViewModel {
 
         try? await characterRepo.update(character)
         syncWidgetData()
+    }
+
+    private func checkPremiumStatus() async -> Bool {
+        for await result in Transaction.currentEntitlements {
+            if case .verified = result { return true }
+        }
+        return false
     }
 
     private func syncWidgetData() {
