@@ -1,25 +1,32 @@
 {
-  "stage": 3,
+  "stage": 4,
   "status": "completed",
   "date_completed": "2026-04-13",
   "current_layer": "done",
   "completed_tasks": [
-    "task_0_scaffold",
-    "task_1_swiftdata_models",
-    "task_2_repository_protocols",
-    "task_3_healthkit_source",
-    "task_4_repository_impl",
-    "task_5_exp_engine_tdd",
-    "task_6_levelup_engine_tdd",
-    "task_7_share_notification_engines",
-    "task_8_home_viewmodel",
-    "task_9_remaining_viewmodels",
-    "task_10_onboarding_views",
-    "task_11_maintab_homeview",
-    "task_12_all_screens",
-    "task_13_widgetkit_extension",
-    "task_14_storekit_premium_gate"
+    "test_agent_edge_cases",
+    "security_agent_review",
+    "performance_agent_fixes"
   ],
-  "next_stage": 4,
-  "note": "E2E 실기기 검증 항목은 수동 확인 필요 (HealthKit, LevelUp 연출, 위젯 업데이트, StoreKit Sandbox)"
+  "findings": {
+    "test_agent": [
+      "EXPEngineEdgeCaseTests: 0걸음, 경계값, 단조증가, evolutionStage 경계 검증",
+      "LevelUpEngineEdgeCaseTests: 정확한 requiredEXP, 진화 경계(Lv10/20/30), apply 함수 검증",
+      "WidgetSharedDataTests: Codable 라운드트립, 기본값 안전성"
+    ],
+    "security_agent": [
+      "수정: windows.first → keyWindow (iOS 16+ deprecated 제거)",
+      "수정: print() → #if DEBUG guard (릴리즈 빌드 로그 제거)",
+      "확인: App Group ID 일관성 OK",
+      "확인: HealthKit 데이터 기기 밖 미유출 OK",
+      "확인: 민감 정보/하드코딩 자격증명 없음 OK"
+    ],
+    "performance_agent": [
+      "수정: EXP 중복 누적 버그 → delta 기반 sync + upsertTodayRecord",
+      "수정: checkPremiumStatus() → 세션 내 캐시 (StoreKit 중복 조회 방지)",
+      "수정: syncWidgetData() WidgetSharedData.load() 불필요 호출 제거"
+    ]
+  },
+  "next_stage": 5,
+  "note": "실기기 E2E 항목은 수동 확인 필요"
 }
