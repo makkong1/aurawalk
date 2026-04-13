@@ -15,6 +15,9 @@ final class HomeViewModel {
     var levelUpResult: LevelUpResult?
     var errorMessage: String?
 
+    // 세션 내 캐시 — StoreKit 매번 조회 방지
+    private var cachedIsPremium: Bool?
+
     // Dependencies
     private let characterRepo: CharacterRepositoryProtocol
     private let stepRepo: StepRepositoryProtocol
@@ -63,7 +66,7 @@ final class HomeViewModel {
     private func processEXP() async {
         guard let character else { return }
 
-        // 레벨 10 이상은 프리미엄 전용 (무료 유저는 게이트 표시)
+        // 레벨 10 이상은 프리미엄 전용 (세션 캐시로 StoreKit 중복 조회 방지)
         if character.level >= 10 {
             let isPremium = await checkPremiumStatus()
             if !isPremium {
@@ -72,10 +75,31 @@ final class HomeViewModel {
             }
         }
 
+        // 오늘 이미 처리된 걸음 수 조회 → 델타만 EXP 추가 (중복 누적 방지)
+        let today = Calendar.current.startOfDay(for: .now)
+        let tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: today)!
+        let existingRecords = (try? await stepRepo.fetchRecords(from: today, to: tomorrow)) ?? []
+        let lastRecordedSteps = existingRecords.first?.steps ?? 0
+
+        guard todaySteps > lastRecordedSteps else {
+            syncWidgetData()
+            return
+        }
+
+        let deltaSteps = todaySteps - lastRecordedSteps
         let streak = character.streakDays
-        let newEXP = expEngine.calculateEXP(steps: todaySteps, streak: streak)
-        character.currentEXP = newEXP
-        character.totalEXP += newEXP
+        let deltaEXP = expEngine.calculateEXP(steps: deltaSteps, streak: streak)
+        character.currentEXP += deltaEXP
+        character.totalEXP += deltaEXP
+
+        // 오늘 레코드 upsert
+        let totalEXP = expEngine.calculateEXP(steps: todaySteps, streak: streak)
+        try? await stepRepo.upsertTodayRecord(
+            steps: todaySteps,
+            earnedEXP: totalEXP,
+            milestoneBonus: 0,
+            streakMultiplier: min(1.0 + Double(streak) * 0.05, 1.5)
+        )
 
         // 레벨업 체크
         if let result = levelUpEngine.process(character: character) {
@@ -100,22 +124,26 @@ final class HomeViewModel {
     }
 
     private func checkPremiumStatus() async -> Bool {
-        for await result in Transaction.currentEntitlements {
-            if case .verified = result { return true }
+        if let cached = cachedIsPremium { return cached }
+        var result = false
+        for await entitlement in Transaction.currentEntitlements {
+            if case .verified = entitlement { result = true; break }
         }
-        return false
+        cachedIsPremium = result
+        return result
     }
 
     private func syncWidgetData() {
         guard let character else { return }
-        var shared = WidgetSharedData.load()
-        shared.todaySteps = todaySteps
-        shared.currentLevel = character.level
-        shared.currentEXP = character.currentEXP
-        shared.requiredEXP = expEngine.requiredEXP(for: character.level)
-        shared.characterName = character.name
-        shared.evolutionStage = character.evolutionStage
-        shared.save()
+        // 불필요한 load() 제거 — 직접 생성 후 저장
+        WidgetSharedData(
+            todaySteps: todaySteps,
+            currentLevel: character.level,
+            currentEXP: character.currentEXP,
+            requiredEXP: expEngine.requiredEXP(for: character.level),
+            characterName: character.name,
+            evolutionStage: character.evolutionStage
+        ).save()
 
         Task { @MainActor in
             WidgetCenter.shared.reloadAllTimelines()

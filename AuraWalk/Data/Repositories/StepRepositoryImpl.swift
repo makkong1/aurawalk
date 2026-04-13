@@ -30,4 +30,28 @@ final class StepRepositoryImpl: StepRepositoryProtocol {
         )
         return try context.fetch(descriptor)
     }
+
+    func upsertTodayRecord(steps: Int, earnedEXP: Int, milestoneBonus: Int, streakMultiplier: Double) async throws {
+        let today = Calendar.current.startOfDay(for: .now)
+        let tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: today)!
+        let existing = try fetchRecords(from: today, to: tomorrow)
+
+        if let record = existing.first {
+            // 기존 레코드 업데이트
+            record.steps = steps
+            record.earnedEXP = earnedEXP
+            record.milestoneBonus = milestoneBonus
+            record.streakMultiplier = streakMultiplier
+        } else {
+            let record = DailyStepRecord(
+                date: today,
+                steps: steps,
+                earnedEXP: earnedEXP,
+                milestoneBonus: milestoneBonus,
+                streakMultiplier: streakMultiplier
+            )
+            context.insert(record)
+        }
+        try context.save()
+    }
 }
