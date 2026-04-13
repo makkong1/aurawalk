@@ -1,0 +1,88 @@
+{
+  "stage": 2,
+  "status": "completed",
+  "date": "2026-04-12",
+  "app": "AuraWalk",
+  "architecture": {
+    "pattern": "MVVM + Domain Layer",
+    "server_required": false,
+    "server_note": "MVP 완전 로컬. Post-MVP v1.1에서 Supabase 기반 랭킹 서버 검토.",
+    "layers": [
+      "Presentation (SwiftUI Views)",
+      "ViewModel (@Observable)",
+      "Domain (EXPEngine, LevelUpEngine, ShareCardEngine, NotificationEngine)",
+      "Repository (Protocol 추상화)",
+      "Data Source (HealthKit, SwiftData, UserDefaults)"
+    ]
+  },
+  "tech_stack": {
+    "language": "Swift 6.0",
+    "ui": "SwiftUI",
+    "min_ios": "17.2",
+    "database": "SwiftData",
+    "state_management": "@Observable (Swift 5.9+)",
+    "character_rendering": "Lottie (lottie-ios 5.x) + CAEmitterLayer",
+    "healthkit": "HKObserverQuery + enableBackgroundDelivery",
+    "widget": "WidgetKit (App Group UserDefaults 공유)",
+    "widget_refresh": "15분 타임라인 + 앱 진입 시 강제 reload",
+    "notification": "UNUserNotificationCenter (로컬)",
+    "share_card": "ImageRenderer + UIActivityViewController",
+    "subscription": "StoreKit 2"
+  },
+  "exp_algorithm": {
+    "formula": "requiredEXP(level) = 1000 × (level ^ 1.6) + 500 × level",
+    "base_conversion": "1걸음 = 1 EXP",
+    "milestone_bonus": {
+      "5000_7999": 500,
+      "8000_9999": 1000,
+      "10000_plus": 2000
+    },
+    "streak_multiplier": "min(1.0 + streakDays × 0.05, 1.5)",
+    "level_examples": {
+      "lv1_to_2": "1,500 EXP (~1일)",
+      "lv5_to_6": "10,350 EXP (~3일)",
+      "lv10_to_11": "34,100 EXP (~1주)"
+    }
+  },
+  "data_storage": {
+    "swiftdata": ["CharacterState", "DailyStepRecord", "LevelUpHistory"],
+    "userdefaults_app_group": "SharedStepData (위젯 공유)",
+    "userdefaults": "앱 설정 (알림, 테마)",
+    "bundle": "레벨업 테이블 JSON, 캐릭터 에셋 메타",
+    "file_manager_tmp": "공유 카드 이미지 (공유 후 삭제)"
+  },
+  "screens": {
+    "total": 12,
+    "list": [
+      "SCR-001: 스플래시",
+      "SCR-002: 온보딩 A (컨셉 소개)",
+      "SCR-003: 온보딩 B (캐릭터 선택)",
+      "SCR-004: 온보딩 C (HealthKit 권한)",
+      "SCR-005: 홈 (캐릭터 메인)",
+      "SCR-006: 성장 기록 통계",
+      "SCR-007: 캐릭터 도감 (진화 트리)",
+      "SCR-008: 레벨업 연출 (풀스크린)",
+      "SCR-009: 공유 카드 생성",
+      "SCR-010: 설정",
+      "SCR-011: HealthKit 재요청 안내",
+      "SCR-012: 위젯 온보딩 안내"
+    ]
+  },
+  "decisions": {
+    "ui_framework": "SwiftUI (Widget은 SwiftUI 전용, UIKit 병행 비효율 회피)",
+    "character_rendering": "Lottie 주력 (PNG는 200MB 용량 위험, SpriteKit은 오버엔지니어링)",
+    "database": "SwiftData (iOS 17.2+ 타겟으로 초기 버그 회피, @Query 통합)",
+    "healthkit_sync": "HKObserverQuery + 15분 위젯 타임라인 + 앱 진입 강제 동기화",
+    "exp_curve": "지수 1.6 (초반 빠른 성장감 + 장기 리텐션 균형)"
+  },
+  "next_stage": {
+    "stage": 3,
+    "name": "개발 에이전트 팀",
+    "priority_tasks": [
+      "SwiftData 모델 구현",
+      "HealthKit 연동 구현",
+      "EXPEngine 구현 및 단위 테스트",
+      "WidgetKit Extension 구현"
+    ]
+  }
+}

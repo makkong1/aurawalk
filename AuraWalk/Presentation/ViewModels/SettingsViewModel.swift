@@ -2,6 +2,7 @@
 import Observation
 import StoreKit
 
+@MainActor
 @Observable
 final class SettingsViewModel {
     var notificationsEnabled: Bool {

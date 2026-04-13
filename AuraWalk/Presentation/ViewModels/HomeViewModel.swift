@@ -4,6 +4,7 @@ import SwiftUI
 import WidgetKit
 import StoreKit
 
+@MainActor
 @Observable
 final class HomeViewModel {
     // State
@@ -157,7 +158,7 @@ final class HomeViewModel {
     }
 
     var lottieFileName: String {
-        guard let character else { return "character_idle" }
+        guard character != nil else { return "character_idle" }
         if todaySteps > 8000 { return "character_walk" }
         return "character_idle"
     }

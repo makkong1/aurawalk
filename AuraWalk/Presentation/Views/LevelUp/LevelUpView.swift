@@ -1,6 +1,5 @@
 // AuraWalk/Presentation/Views/LevelUp/LevelUpView.swift
 import SwiftUI
-import Lottie
 
 struct LevelUpView: View {
     let result: LevelUpResult
@@ -12,9 +11,10 @@ struct LevelUpView: View {
             Color(hex: "#1a1a2e").ignoresSafeArea()
 
             VStack(spacing: 24) {
-                LottieView(animation: .named(result.didEvolve ? "character_evolve" : "character_levelup"))
-                    .playing(loopMode: .playOnce)
-                    .frame(width: 200, height: 200)
+                CharacterPlaceholderView(
+                    animationName: result.didEvolve ? "character_evolve" : "character_levelup",
+                    size: 200
+                )
 
                 Text(result.didEvolve ? "진화했다! ✨" : "레벨 업! 🎉")
                     .font(.system(size: 32, weight: .bold))

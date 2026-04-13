@@ -2,6 +2,7 @@
 import SwiftData
 import Foundation
 
+@MainActor
 final class StepRepositoryImpl: StepRepositoryProtocol {
     private let context: ModelContext
     private let healthKitSource: HealthKitSource
@@ -34,7 +35,7 @@ final class StepRepositoryImpl: StepRepositoryProtocol {
     func upsertTodayRecord(steps: Int, earnedEXP: Int, milestoneBonus: Int, streakMultiplier: Double) async throws {
         let today = Calendar.current.startOfDay(for: .now)
         let tomorrow = Calendar.current.date(byAdding: .day, value: 1, to: today)!
-        let existing = try fetchRecords(from: today, to: tomorrow)
+        let existing = try await fetchRecords(from: today, to: tomorrow)
 
         if let record = existing.first {
             // 기존 레코드 업데이트

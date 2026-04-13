@@ -2,6 +2,7 @@
 import HealthKit
 import Foundation
 
+@MainActor
 final class HealthKitSource {
     private let store = HKHealthStore()
     private let stepType = HKQuantityType(.stepCount)
@@ -44,11 +45,13 @@ final class HealthKitSource {
 
     // MARK: - Background Delivery
 
-    func enableBackgroundDelivery(handler: @escaping () -> Void) {
+    func enableBackgroundDelivery(handler: @escaping @Sendable () -> Void) {
         guard HKHealthStore.isHealthDataAvailable() else { return }
 
         let query = HKObserverQuery(sampleType: stepType, predicate: nil) { _, completionHandler, error in
-            if error == nil { handler() }
+            if error == nil {
+                Task { @MainActor in handler() }
+            }
             completionHandler()
         }
         store.execute(query)

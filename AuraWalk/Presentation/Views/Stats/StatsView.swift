@@ -58,7 +58,9 @@ struct StatsView: View {
             }
             .navigationTitle("성장 기록")
             .navigationBarTitleDisplayMode(.large)
-            .task { await viewModel.onAppear() }
+            .task { @MainActor in
+                await viewModel.onAppear()
+            }
         }
     }
 }

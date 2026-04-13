@@ -2,6 +2,7 @@
 import Observation
 import Foundation
 
+@MainActor
 @Observable
 final class StatsViewModel {
     var records: [DailyStepRecord] = []

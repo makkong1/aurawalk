@@ -7,10 +7,6 @@ options:
   createIntermediateGroups: true
   generateEmptyDirectories: true
 
-packages:
-  Lottie:
-    url: https://github.com/airbnb/lottie-ios
-    from: 5.0.0
 
 settings:
   base:
@@ -29,10 +25,10 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.aurawk.app
         INFOPLIST_FILE: AuraWalk/Info.plist
+        INFOPLIST_PREPROCESS: YES
         CODE_SIGN_STYLE: Automatic
         TARGETED_DEVICE_FAMILY: "1"
     dependencies:
-      - package: Lottie
       - target: AuraWalkWidget
         embed: false
     entitlements:
@@ -48,10 +44,12 @@ targets:
     platform: iOS
     sources:
       - path: AuraWalkWidget
+      - path: AuraWalk/Data/Sources/WidgetSharedData.swift
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.aurawk.app.widget
         INFOPLIST_FILE: AuraWalkWidget/Info.plist
+        INFOPLIST_PREPROCESS: YES
         CODE_SIGN_STYLE: Automatic
     entitlements:
       path: AuraWalkWidget/AuraWalkWidget.entitlements

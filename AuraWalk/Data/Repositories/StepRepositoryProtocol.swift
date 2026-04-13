@@ -1,6 +1,7 @@
 // AuraWalk/Data/Repositories/StepRepositoryProtocol.swift
 import Foundation
 
+@MainActor
 protocol StepRepositoryProtocol {
     func fetchSteps(for date: Date) async throws -> Int
     func saveRecord(_ record: DailyStepRecord) async throws

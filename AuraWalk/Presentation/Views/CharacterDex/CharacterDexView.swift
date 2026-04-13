@@ -1,6 +1,5 @@
 // AuraWalk/Presentation/Views/CharacterDex/CharacterDexView.swift
 import SwiftUI
-import Lottie
 
 struct CharacterDexView: View {
     @State var viewModel: CharacterDexViewModel
@@ -20,9 +19,7 @@ struct CharacterDexView: View {
                                         .fill(isUnlocked ? Color(hex: "#5856d6").opacity(0.2) : Color.white.opacity(0.05))
                                         .frame(height: 120)
                                     if isUnlocked {
-                                        LottieView(animation: .named(viewModel.lottieFile(for: stage)))
-                                            .playing(loopMode: .loop)
-                                            .frame(width: 80, height: 80)
+                                        CharacterPlaceholderView(animationName: viewModel.lottieFile(for: stage), size: 80)
                                     } else {
                                         Image(systemName: "lock.fill")
                                             .foregroundColor(.white.opacity(0.2))

@@ -1,6 +1,7 @@
 // AuraWalk/Presentation/ViewModels/CharacterDexViewModel.swift
 import Observation
 
+@MainActor
 @Observable
 final class CharacterDexViewModel {
     var character: CharacterState?

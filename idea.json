@@ -1,0 +1,56 @@
+{
+  "stage": 1,
+  "status": "completed",
+  "date": "2026-04-12",
+  "selected_app": {
+    "name": "AuraWalk",
+    "concept": "오늘 걸은 발걸음이 나만의 캐릭터를 키운다, 걷기가 RPG가 되는 순간.",
+    "category": "피트니스/게임",
+    "score": 85,
+    "core_loop": "걸음 수(HealthKit) → EXP 환산 → 캐릭터 레벨업/진화 → 공유 카드 바이럴",
+    "tech_stack": ["HealthKit", "WidgetKit", "CoreMotion", "UIActivityViewController"]
+  },
+  "mvp_features": [
+    {
+      "name": "걸음 수 연동 캐릭터 성장 엔진",
+      "description": "HealthKit 일일 걸음 수 → EXP 환산 → 5단계 캐릭터 진화 (MVP: 단일 계열)",
+      "days": 14
+    },
+    {
+      "name": "홈/잠금화면 위젯 (WidgetKit)",
+      "description": "캐릭터 상태 + 오늘 걸음 수 + 레벨업까지 남은 걸음 수 표시",
+      "days": 7
+    },
+    {
+      "name": "레벨업 공유 카드 생성",
+      "description": "레벨업 시 감성 카드 자동 생성 → Instagram Stories / 카카오톡 공유",
+      "days": 5
+    }
+  ],
+  "mvp_timeline_weeks": "6~7주",
+  "monetization": {
+    "free_tier": "레벨 1~10, Small 위젯 1개, 7일 기록",
+    "premium_monthly": "5900원",
+    "premium_annual": "39900원",
+    "iap": "캐릭터 팩 2900원 단건",
+    "conversion_trigger": "레벨 10 도달 후 7일 무료 트라이얼"
+  },
+  "runner_up": "FocusAura",
+  "technical_challenges": [
+    "EXP 환산 밸런스 알고리즘 설계 (레벨별 지수 곡선)",
+    "캐릭터 에셋 방식 결정 (PNG vs Lottie vs SpriteKit)",
+    "HealthKit 백그라운드 딜리버리 + WidgetKit 동기화 아키텍처"
+  ],
+  "candidates_evaluated": [
+    { "name": "AuraWalk", "score": 85, "result": "SELECTED" },
+    { "name": "FocusAura", "score": 83, "result": "runner-up" },
+    { "name": "LensWord", "score": 83, "result": "pass" },
+    { "name": "1-Min Habit", "score": 79, "result": "pass" },
+    { "name": "VoiceDiary", "score": 79, "result": "pass" },
+    { "name": "MoodLens", "score": 71, "result": "pass" },
+    { "name": "SnapCalorie", "score": null, "result": "fail" },
+    { "name": "SkinLog", "score": null, "result": "fail" },
+    { "name": "RecipeSnap", "score": null, "result": "fail" },
+    { "name": "AR명함", "score": null, "result": "fail" }
+  ]
+}

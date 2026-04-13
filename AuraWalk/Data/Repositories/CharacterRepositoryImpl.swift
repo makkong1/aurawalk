@@ -2,6 +2,7 @@
 import SwiftData
 import Foundation
 
+@MainActor
 final class CharacterRepositoryImpl: CharacterRepositoryProtocol {
     private let context: ModelContext
 

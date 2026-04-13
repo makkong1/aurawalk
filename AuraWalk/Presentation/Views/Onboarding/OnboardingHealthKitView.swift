@@ -22,7 +22,7 @@ struct OnboardingHealthKitView: View {
                     .multilineTextAlignment(.center)
                 Spacer()
                 Button(isRequesting ? "권한 요청 중..." : "권한 허용하기") {
-                    Task {
+                    Task { @MainActor in
                         isRequesting = true
                         try? await healthKitSource.requestAuthorization()
                         isRequesting = false

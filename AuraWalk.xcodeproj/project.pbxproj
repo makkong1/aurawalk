@@ -7,12 +7,52 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		470AF3CF42BD12AA367EFB1F /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 536C04DD65E4592395F10A6C /* Lottie */; };
+		030BBA83A8CC7246A42EC5D8 /* WidgetOnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59F614CC83BD7E73F0E99C62 /* WidgetOnboardingView.swift */; };
+		0C7B82C2F64EC0AB122279CD /* CharacterDexViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0060B006B160B078A2824299 /* CharacterDexViewModel.swift */; };
+		0ED114440DE83D35539144E3 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1C3E8862D5BDCB817AC2E15 /* MainTabView.swift */; };
+		1C7F0672E09F469164D81A82 /* HealthKitSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AB023C25C652187542BA598 /* HealthKitSource.swift */; };
+		1DEF29F36054B0F68102EA23 /* OnboardingHealthKitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BA64273DD0A06C2287943FE /* OnboardingHealthKitView.swift */; };
+		2143569ED5987E5E366AFB46 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C24802576F3F9EAE4CAFD75D /* SettingsViewModel.swift */; };
+		2503E1E13D0479C53BDF7EC8 /* HealthKitReRequestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10C88DBEDCD9719599DDDDB9 /* HealthKitReRequestView.swift */; };
+		298CF77832628F9A0B2D3807 /* OnboardingCharacterPickView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E8A0FEDCBDE631A5B92E14A /* OnboardingCharacterPickView.swift */; };
+		29B312F8619ADC126CB6A17E /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BDA68843BF1832082656FE6 /* StatsView.swift */; };
+		334946B9F1A674A38BC953BA /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D45AAC61BF14F675D17A4377 /* SplashView.swift */; };
+		42CD0864E4BF8742A62CA0D4 /* WidgetEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDDB41D459D96CBE0C2EA0F3 /* WidgetEntry.swift */; };
+		4458C7FA33930F005BA92119 /* EXPEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181CE18C081A93BAAC011F19 /* EXPEngineTests.swift */; };
+		4BCD27790A525114535FDC73 /* CharacterPlaceholderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74A8559926C303D56E2ABA12 /* CharacterPlaceholderView.swift */; };
+		4D5E4E78285D38228C48BEE6 /* EXPEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1B7943181DF028B6430F28A /* EXPEngine.swift */; };
+		50BBA12AE7F662E9619B7530 /* StatsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2569757B3EED8B8A73F92A6E /* StatsViewModel.swift */; };
+		5229B84D7526CCC57A94C1FB /* StepRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CBD59330239DB5F9BA5683B /* StepRepositoryProtocol.swift */; };
+		55003C94D78042025582B986 /* LevelUpHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 987C6A38387ECAA044C7D386 /* LevelUpHistory.swift */; };
+		567154CF86277287513DD603 /* NotificationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22DFA99A265DFE2DC328CB98 /* NotificationEngine.swift */; };
 		5E81DCAC307AE64341F850E9 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 4BA629BAF5049CA394592ACD /* README.md */; };
+		655AFA93097C067822BA6B35 /* CharacterDexView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D418A965F8A935D891628FFD /* CharacterDexView.swift */; };
 		82D019352375EB680DF810A2 /* LevelTable.json in Resources */ = {isa = PBXBuildFile; fileRef = 9570B501D1CC021210682A01 /* LevelTable.json */; };
 		8348495E46907B411A4B91AB /* AuraWalkWidgetPlaceholder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8267D912E9AC358D6FF7746C /* AuraWalkWidgetPlaceholder.swift */; };
+		88622A701B693BD479C5FCA2 /* ContentRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96A474F1B2975B954CA00B8D /* ContentRootView.swift */; };
+		8A87BF31FFED4A45BB45F8A3 /* WidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BDB6CAF9DF5C64B6E598717 /* WidgetViews.swift */; };
 		9F8F40A9AB7FDD98366312C0 /* AuraWalkTestsPlaceholder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D044F6E61D1E99404F681E7 /* AuraWalkTestsPlaceholder.swift */; };
+		A2772FC75E64F9C951FD973E /* WidgetSharedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9729033FD6F430C3D9CA7AF9 /* WidgetSharedData.swift */; };
+		A7B65EAA9C71E5A3678D145F /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4528D8276EA044632D23A495 /* HomeViewModel.swift */; };
+		B234D2BD949AD5BF6FB2B63C /* OnboardingConceptView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83B40637E60D100E3E30B576 /* OnboardingConceptView.swift */; };
+		B7FA0B49724914BF57ECE07A /* LevelUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8AC2398F29D516BB74C1BA9 /* LevelUpView.swift */; };
+		BB1B107B51740650BD44FC6E /* CharacterRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = C25D7471FC1EDA441282A9A7 /* CharacterRepositoryProtocol.swift */; };
+		BB21D39C5296C145FBB52BDD /* WidgetSharedDataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E8FFA464B6F14C09B9C63A4 /* WidgetSharedDataTests.swift */; };
+		BB55DB595754B16388FA9EFA /* ShareCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EA85F423D27B3B278B8FFED /* ShareCardView.swift */; };
+		C07C527C1F3E557474768433 /* AuraWalkWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF26F63298BB50DC5654DE11 /* AuraWalkWidget.swift */; };
 		C65CD681CD1D6683AE4E3FE4 /* AuraWalkApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61EFA056E5B03D318890CF28 /* AuraWalkApp.swift */; };
+		C96F89650933FDF71F9E229D /* WidgetSharedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9729033FD6F430C3D9CA7AF9 /* WidgetSharedData.swift */; };
+		CFE91DCF422497A490FCE5B6 /* CharacterRepositoryImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53511231755799477EF4A5BE /* CharacterRepositoryImpl.swift */; };
+		D574DB02AF19FEE97F62C8BE /* EXPEngineEdgeCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE7A80F6E6279BF4C028EAF5 /* EXPEngineEdgeCaseTests.swift */; };
+		D6A70796247167C342500CF2 /* ShareCardEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97E5A09D267B21C3A942691B /* ShareCardEngine.swift */; };
+		D95361E89D1AD38449641A3B /* LevelUpEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F797030730A0F40071E97494 /* LevelUpEngine.swift */; };
+		D9B530D2B7AEE52A5FFF7619 /* CharacterState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8AAF1B289F8A8105FE05A18 /* CharacterState.swift */; };
+		E1F89BCF12EC014F2C31695C /* StepRepositoryImpl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A92EC79FB6C2FE75F706B12 /* StepRepositoryImpl.swift */; };
+		E3A5599C9BFD4A4443AD266F /* LevelUpEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EAF04BAF39231521A47A194 /* LevelUpEngineTests.swift */; };
+		E557ACF75DA787F1666AEA46 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4243416C428B7EADB6B3421F /* HomeView.swift */; };
+		F0890A19BBE9D75BCFD62226 /* DailyStepRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64D43C4902CBD595506DF864 /* DailyStepRecord.swift */; };
+		F3C8EE0AC35C2E49E07A3F83 /* LevelUpEngineEdgeCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE951360C95EFF1B41026A2E /* LevelUpEngineEdgeCaseTests.swift */; };
+		F49BEEECFD7AE6437226F79A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36A6D776739D57D2E45BDAA1 /* SettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -33,52 +73,78 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		0060B006B160B078A2824299 /* CharacterDexViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterDexViewModel.swift; sourceTree = "<group>"; };
+		0BA64273DD0A06C2287943FE /* OnboardingHealthKitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingHealthKitView.swift; sourceTree = "<group>"; };
+		0BDB6CAF9DF5C64B6E598717 /* WidgetViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetViews.swift; sourceTree = "<group>"; };
 		107E9A69DBD1932ABBA29E6D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		10C88DBEDCD9719599DDDDB9 /* HealthKitReRequestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitReRequestView.swift; sourceTree = "<group>"; };
 		1195B29B209723A8E52488DC /* AuraWalk.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AuraWalk.entitlements; sourceTree = "<group>"; };
 		12B3D9EB8BEDDDA993A99D23 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		181CE18C081A93BAAC011F19 /* EXPEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EXPEngineTests.swift; sourceTree = "<group>"; };
+		22DFA99A265DFE2DC328CB98 /* NotificationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationEngine.swift; sourceTree = "<group>"; };
 		24163D416BC639EC648AEE98 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		2569757B3EED8B8A73F92A6E /* StatsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsViewModel.swift; sourceTree = "<group>"; };
 		25E60FB0379E7DE496B5A2C7 /* AuraWalkWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = AuraWalkWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		2DFB917F63DD6697B0E8FB38 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		36A6D776739D57D2E45BDAA1 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3AB023C25C652187542BA598 /* HealthKitSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitSource.swift; sourceTree = "<group>"; };
+		3E8A0FEDCBDE631A5B92E14A /* OnboardingCharacterPickView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingCharacterPickView.swift; sourceTree = "<group>"; };
 		41B4924D30F6309B664A23AA /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		4243416C428B7EADB6B3421F /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		4528D8276EA044632D23A495 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
 		4B197A57CE3A4E7762EA498F /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
 		4BA629BAF5049CA394592ACD /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		53511231755799477EF4A5BE /* CharacterRepositoryImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterRepositoryImpl.swift; sourceTree = "<group>"; };
 		5601C93141745656895B2AE9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		59F614CC83BD7E73F0E99C62 /* WidgetOnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetOnboardingView.swift; sourceTree = "<group>"; };
 		5D044F6E61D1E99404F681E7 /* AuraWalkTestsPlaceholder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraWalkTestsPlaceholder.swift; sourceTree = "<group>"; };
+		5EAF04BAF39231521A47A194 /* LevelUpEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelUpEngineTests.swift; sourceTree = "<group>"; };
 		61EFA056E5B03D318890CF28 /* AuraWalkApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraWalkApp.swift; sourceTree = "<group>"; };
+		64D43C4902CBD595506DF864 /* DailyStepRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyStepRecord.swift; sourceTree = "<group>"; };
 		6B8DA19480535198D2413261 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
 		6BE6CDC58A62AFA8D4E907A3 /* AuraWalkWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AuraWalkWidget.entitlements; sourceTree = "<group>"; };
+		6E8FFA464B6F14C09B9C63A4 /* WidgetSharedDataTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSharedDataTests.swift; sourceTree = "<group>"; };
+		74A8559926C303D56E2ABA12 /* CharacterPlaceholderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterPlaceholderView.swift; sourceTree = "<group>"; };
 		75583B7D5459179B5D444BB0 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		7BDA68843BF1832082656FE6 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		7CBD59330239DB5F9BA5683B /* StepRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepRepositoryProtocol.swift; sourceTree = "<group>"; };
 		8267D912E9AC358D6FF7746C /* AuraWalkWidgetPlaceholder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraWalkWidgetPlaceholder.swift; sourceTree = "<group>"; };
+		83B40637E60D100E3E30B576 /* OnboardingConceptView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingConceptView.swift; sourceTree = "<group>"; };
 		8E065AC8E41633179CF7F193 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
 		9389F8C4B9DD33206D3F6924 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
 		9570B501D1CC021210682A01 /* LevelTable.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = LevelTable.json; sourceTree = "<group>"; };
 		95E54961BDBED1A09028D977 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		96A474F1B2975B954CA00B8D /* ContentRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentRootView.swift; sourceTree = "<group>"; };
+		9729033FD6F430C3D9CA7AF9 /* WidgetSharedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSharedData.swift; sourceTree = "<group>"; };
+		97E5A09D267B21C3A942691B /* ShareCardEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCardEngine.swift; sourceTree = "<group>"; };
+		987C6A38387ECAA044C7D386 /* LevelUpHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelUpHistory.swift; sourceTree = "<group>"; };
+		9A92EC79FB6C2FE75F706B12 /* StepRepositoryImpl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepRepositoryImpl.swift; sourceTree = "<group>"; };
 		9CFD66D5C1AE572BD70FF45E /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
-		A0698EC3B69772C24F7F5278 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		9EA85F423D27B3B278B8FFED /* ShareCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCardView.swift; sourceTree = "<group>"; };
+		AE7A80F6E6279BF4C028EAF5 /* EXPEngineEdgeCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EXPEngineEdgeCaseTests.swift; sourceTree = "<group>"; };
 		B38099BE395D6F763F8CFB40 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
 		BB538EB8FCAB8D9CEED84DC6 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
 		BE23844D4C12C3F9F8C60227 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		BE951360C95EFF1B41026A2E /* LevelUpEngineEdgeCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelUpEngineEdgeCaseTests.swift; sourceTree = "<group>"; };
+		C1B7943181DF028B6430F28A /* EXPEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EXPEngine.swift; sourceTree = "<group>"; };
+		C1C3E8862D5BDCB817AC2E15 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		C24802576F3F9EAE4CAFD75D /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		C25D7471FC1EDA441282A9A7 /* CharacterRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterRepositoryProtocol.swift; sourceTree = "<group>"; };
 		C67A522076C891F652EC44EC /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
 		C9449E9A82C81152C62FDCC8 /* AuraWalkTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AuraWalkTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		CB414B0E9C307BAECF035E37 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
-		CE984D7A3A80A4BCADE25E9A /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
 		D10BADAD3580E951125B5BD3 /* AuraWalk.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AuraWalk.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D418A965F8A935D891628FFD /* CharacterDexView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterDexView.swift; sourceTree = "<group>"; };
+		D45AAC61BF14F675D17A4377 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
 		D68574B801DC69A62FAB4DAF /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
 		DB24348C00A42CB56B6FD94E /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		DDDB41D459D96CBE0C2EA0F3 /* WidgetEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetEntry.swift; sourceTree = "<group>"; };
 		E30ADBF88AA3543998F515FB /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		E8AAF1B289F8A8105FE05A18 /* CharacterState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterState.swift; sourceTree = "<group>"; };
+		F797030730A0F40071E97494 /* LevelUpEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelUpEngine.swift; sourceTree = "<group>"; };
+		F8AC2398F29D516BB74C1BA9 /* LevelUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelUpView.swift; sourceTree = "<group>"; };
 		FBFF7CD04C67CC1DAFD26F48 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		FF26F63298BB50DC5654DE11 /* AuraWalkWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuraWalkWidget.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFrameworksBuildPhase section */
-		CB53F2709EEFF37F78EBC98D /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				470AF3CF42BD12AA367EFB1F /* Lottie in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		023B0597B1E977365B26CCDD /* Resources */ = {
@@ -94,6 +160,7 @@
 			isa = PBXGroup;
 			children = (
 				12B3D9EB8BEDDDA993A99D23 /* .gitkeep */,
+				D418A965F8A935D891628FFD /* CharacterDexView.swift */,
 			);
 			path = CharacterDex;
 			sourceTree = "<group>";
@@ -122,6 +189,9 @@
 			isa = PBXGroup;
 			children = (
 				9389F8C4B9DD33206D3F6924 /* .gitkeep */,
+				74A8559926C303D56E2ABA12 /* CharacterPlaceholderView.swift */,
+				96A474F1B2975B954CA00B8D /* ContentRootView.swift */,
+				C1C3E8862D5BDCB817AC2E15 /* MainTabView.swift */,
 				03DC6948DEB625BADE29234D /* CharacterDex */,
 				E5D8F5FD94CAD32504079A15 /* Home */,
 				8B6DD12042FE0B6C65FFDC12 /* LevelUp */,
@@ -137,6 +207,7 @@
 			isa = PBXGroup;
 			children = (
 				9CFD66D5C1AE572BD70FF45E /* .gitkeep */,
+				9EA85F423D27B3B278B8FFED /* ShareCardView.swift */,
 			);
 			path = ShareCard;
 			sourceTree = "<group>";
@@ -200,6 +271,11 @@
 			children = (
 				BB538EB8FCAB8D9CEED84DC6 /* .gitkeep */,
 				5D044F6E61D1E99404F681E7 /* AuraWalkTestsPlaceholder.swift */,
+				AE7A80F6E6279BF4C028EAF5 /* EXPEngineEdgeCaseTests.swift */,
+				181CE18C081A93BAAC011F19 /* EXPEngineTests.swift */,
+				BE951360C95EFF1B41026A2E /* LevelUpEngineEdgeCaseTests.swift */,
+				5EAF04BAF39231521A47A194 /* LevelUpEngineTests.swift */,
+				6E8FFA464B6F14C09B9C63A4 /* WidgetSharedDataTests.swift */,
 			);
 			path = AuraWalkTests;
 			sourceTree = "<group>";
@@ -208,6 +284,10 @@
 			isa = PBXGroup;
 			children = (
 				BE23844D4C12C3F9F8C60227 /* .gitkeep */,
+				3E8A0FEDCBDE631A5B92E14A /* OnboardingCharacterPickView.swift */,
+				83B40637E60D100E3E30B576 /* OnboardingConceptView.swift */,
+				0BA64273DD0A06C2287943FE /* OnboardingHealthKitView.swift */,
+				D45AAC61BF14F675D17A4377 /* SplashView.swift */,
 			);
 			path = Onboarding;
 			sourceTree = "<group>";
@@ -216,6 +296,10 @@
 			isa = PBXGroup;
 			children = (
 				24163D416BC639EC648AEE98 /* .gitkeep */,
+				C1B7943181DF028B6430F28A /* EXPEngine.swift */,
+				F797030730A0F40071E97494 /* LevelUpEngine.swift */,
+				22DFA99A265DFE2DC328CB98 /* NotificationEngine.swift */,
+				97E5A09D267B21C3A942691B /* ShareCardEngine.swift */,
 				023B0597B1E977365B26CCDD /* Resources */,
 			);
 			path = Domain;
@@ -225,6 +309,7 @@
 			isa = PBXGroup;
 			children = (
 				E30ADBF88AA3543998F515FB /* .gitkeep */,
+				7BDA68843BF1832082656FE6 /* StatsView.swift */,
 			);
 			path = Stats;
 			sourceTree = "<group>";
@@ -242,6 +327,7 @@
 			isa = PBXGroup;
 			children = (
 				95E54961BDBED1A09028D977 /* .gitkeep */,
+				F8AC2398F29D516BB74C1BA9 /* LevelUpView.swift */,
 			);
 			path = LevelUp;
 			sourceTree = "<group>";
@@ -251,8 +337,11 @@
 			children = (
 				DB24348C00A42CB56B6FD94E /* .gitkeep */,
 				6BE6CDC58A62AFA8D4E907A3 /* AuraWalkWidget.entitlements */,
+				FF26F63298BB50DC5654DE11 /* AuraWalkWidget.swift */,
 				8267D912E9AC358D6FF7746C /* AuraWalkWidgetPlaceholder.swift */,
 				5601C93141745656895B2AE9 /* Info.plist */,
+				DDDB41D459D96CBE0C2EA0F3 /* WidgetEntry.swift */,
+				0BDB6CAF9DF5C64B6E598717 /* WidgetViews.swift */,
 			);
 			path = AuraWalkWidget;
 			sourceTree = "<group>";
@@ -261,6 +350,10 @@
 			isa = PBXGroup;
 			children = (
 				B38099BE395D6F763F8CFB40 /* .gitkeep */,
+				0060B006B160B078A2824299 /* CharacterDexViewModel.swift */,
+				4528D8276EA044632D23A495 /* HomeViewModel.swift */,
+				C24802576F3F9EAE4CAFD75D /* SettingsViewModel.swift */,
+				2569757B3EED8B8A73F92A6E /* StatsViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -268,7 +361,9 @@
 		B48335361EB47B6CE0E8A3AD /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				A0698EC3B69772C24F7F5278 /* .gitkeep */,
+				E8AAF1B289F8A8105FE05A18 /* CharacterState.swift */,
+				64D43C4902CBD595506DF864 /* DailyStepRecord.swift */,
+				987C6A38387ECAA044C7D386 /* LevelUpHistory.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -276,7 +371,10 @@
 		C09D967649229745CE1389D3 /* Repositories */ = {
 			isa = PBXGroup;
 			children = (
-				CB414B0E9C307BAECF035E37 /* .gitkeep */,
+				53511231755799477EF4A5BE /* CharacterRepositoryImpl.swift */,
+				C25D7471FC1EDA441282A9A7 /* CharacterRepositoryProtocol.swift */,
+				9A92EC79FB6C2FE75F706B12 /* StepRepositoryImpl.swift */,
+				7CBD59330239DB5F9BA5683B /* StepRepositoryProtocol.swift */,
 			);
 			path = Repositories;
 			sourceTree = "<group>";
@@ -285,6 +383,7 @@
 			isa = PBXGroup;
 			children = (
 				4B197A57CE3A4E7762EA498F /* .gitkeep */,
+				4243416C428B7EADB6B3421F /* HomeView.swift */,
 			);
 			path = Home;
 			sourceTree = "<group>";
@@ -292,7 +391,8 @@
 		EC4900FE28A23C7F30D1F42E /* Sources */ = {
 			isa = PBXGroup;
 			children = (
-				CE984D7A3A80A4BCADE25E9A /* .gitkeep */,
+				3AB023C25C652187542BA598 /* HealthKitSource.swift */,
+				9729033FD6F430C3D9CA7AF9 /* WidgetSharedData.swift */,
 			);
 			path = Sources;
 			sourceTree = "<group>";
@@ -301,6 +401,9 @@
 			isa = PBXGroup;
 			children = (
 				41B4924D30F6309B664A23AA /* .gitkeep */,
+				10C88DBEDCD9719599DDDDB9 /* HealthKitReRequestView.swift */,
+				36A6D776739D57D2E45BDAA1 /* SettingsView.swift */,
+				59F614CC83BD7E73F0E99C62 /* WidgetOnboardingView.swift */,
 			);
 			path = Settings;
 			sourceTree = "<group>";
@@ -331,7 +434,6 @@
 			buildPhases = (
 				A602EC972720571AE08888CE /* Sources */,
 				991E54A8127E8A6D72F96473 /* Resources */,
-				CB53F2709EEFF37F78EBC98D /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -340,7 +442,6 @@
 			);
 			name = AuraWalk;
 			packageProductDependencies = (
-				536C04DD65E4592395F10A6C /* Lottie */,
 			);
 			productName = AuraWalk;
 			productReference = D10BADAD3580E951125B5BD3 /* AuraWalk.app */;
@@ -395,9 +496,6 @@
 			);
 			mainGroup = 4C067E38D35EB216410DA0B5;
 			minimizedProjectReferenceProxies = 1;
-			packageReferences = (
-				93C2927D2466BBA971BFB879 /* XCRemoteSwiftPackageReference "lottie-ios" */,
-			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 385BF48FB30A42C02149F9D5 /* Products */;
 			projectDirPath = "";
@@ -428,6 +526,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				9F8F40A9AB7FDD98366312C0 /* AuraWalkTestsPlaceholder.swift in Sources */,
+				D574DB02AF19FEE97F62C8BE /* EXPEngineEdgeCaseTests.swift in Sources */,
+				4458C7FA33930F005BA92119 /* EXPEngineTests.swift in Sources */,
+				F3C8EE0AC35C2E49E07A3F83 /* LevelUpEngineEdgeCaseTests.swift in Sources */,
+				E3A5599C9BFD4A4443AD266F /* LevelUpEngineTests.swift in Sources */,
+				BB21D39C5296C145FBB52BDD /* WidgetSharedDataTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -435,7 +538,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C07C527C1F3E557474768433 /* AuraWalkWidget.swift in Sources */,
 				8348495E46907B411A4B91AB /* AuraWalkWidgetPlaceholder.swift in Sources */,
+				42CD0864E4BF8742A62CA0D4 /* WidgetEntry.swift in Sources */,
+				A2772FC75E64F9C951FD973E /* WidgetSharedData.swift in Sources */,
+				8A87BF31FFED4A45BB45F8A3 /* WidgetViews.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -444,6 +551,38 @@
 			buildActionMask = 2147483647;
 			files = (
 				C65CD681CD1D6683AE4E3FE4 /* AuraWalkApp.swift in Sources */,
+				655AFA93097C067822BA6B35 /* CharacterDexView.swift in Sources */,
+				0C7B82C2F64EC0AB122279CD /* CharacterDexViewModel.swift in Sources */,
+				4BCD27790A525114535FDC73 /* CharacterPlaceholderView.swift in Sources */,
+				CFE91DCF422497A490FCE5B6 /* CharacterRepositoryImpl.swift in Sources */,
+				BB1B107B51740650BD44FC6E /* CharacterRepositoryProtocol.swift in Sources */,
+				D9B530D2B7AEE52A5FFF7619 /* CharacterState.swift in Sources */,
+				88622A701B693BD479C5FCA2 /* ContentRootView.swift in Sources */,
+				F0890A19BBE9D75BCFD62226 /* DailyStepRecord.swift in Sources */,
+				4D5E4E78285D38228C48BEE6 /* EXPEngine.swift in Sources */,
+				2503E1E13D0479C53BDF7EC8 /* HealthKitReRequestView.swift in Sources */,
+				1C7F0672E09F469164D81A82 /* HealthKitSource.swift in Sources */,
+				E557ACF75DA787F1666AEA46 /* HomeView.swift in Sources */,
+				A7B65EAA9C71E5A3678D145F /* HomeViewModel.swift in Sources */,
+				D95361E89D1AD38449641A3B /* LevelUpEngine.swift in Sources */,
+				55003C94D78042025582B986 /* LevelUpHistory.swift in Sources */,
+				B7FA0B49724914BF57ECE07A /* LevelUpView.swift in Sources */,
+				0ED114440DE83D35539144E3 /* MainTabView.swift in Sources */,
+				567154CF86277287513DD603 /* NotificationEngine.swift in Sources */,
+				298CF77832628F9A0B2D3807 /* OnboardingCharacterPickView.swift in Sources */,
+				B234D2BD949AD5BF6FB2B63C /* OnboardingConceptView.swift in Sources */,
+				1DEF29F36054B0F68102EA23 /* OnboardingHealthKitView.swift in Sources */,
+				F49BEEECFD7AE6437226F79A /* SettingsView.swift in Sources */,
+				2143569ED5987E5E366AFB46 /* SettingsViewModel.swift in Sources */,
+				D6A70796247167C342500CF2 /* ShareCardEngine.swift in Sources */,
+				BB55DB595754B16388FA9EFA /* ShareCardView.swift in Sources */,
+				334946B9F1A674A38BC953BA /* SplashView.swift in Sources */,
+				29B312F8619ADC126CB6A17E /* StatsView.swift in Sources */,
+				50BBA12AE7F662E9619B7530 /* StatsViewModel.swift in Sources */,
+				E1F89BCF12EC014F2C31695C /* StepRepositoryImpl.swift in Sources */,
+				5229B84D7526CCC57A94C1FB /* StepRepositoryProtocol.swift in Sources */,
+				030BBA83A8CC7246A42EC5D8 /* WidgetOnboardingView.swift in Sources */,
+				C96F89650933FDF71F9E229D /* WidgetSharedData.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -549,6 +688,7 @@
 				CODE_SIGN_ENTITLEMENTS = AuraWalkWidget/AuraWalkWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = AuraWalkWidget/Info.plist;
+				INFOPLIST_PREPROCESS = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -584,6 +724,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = AuraWalk/Info.plist;
+				INFOPLIST_PREPROCESS = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -600,6 +741,7 @@
 				CODE_SIGN_ENTITLEMENTS = AuraWalkWidget/AuraWalkWidget.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = AuraWalkWidget/Info.plist;
+				INFOPLIST_PREPROCESS = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -676,6 +818,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = AuraWalk/Info.plist;
+				INFOPLIST_PREPROCESS = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -726,25 +869,6 @@
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
-
-/* Begin XCRemoteSwiftPackageReference section */
-		93C2927D2466BBA971BFB879 /* XCRemoteSwiftPackageReference "lottie-ios" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/airbnb/lottie-ios";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 5.0.0;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		536C04DD65E4592395F10A6C /* Lottie */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 93C2927D2466BBA971BFB879 /* XCRemoteSwiftPackageReference "lottie-ios" */;
-			productName = Lottie;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 31E5D37F3218A54212E732C8 /* Project object */;
 }

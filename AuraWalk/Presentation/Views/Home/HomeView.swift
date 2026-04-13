@@ -1,6 +1,5 @@
 // AuraWalk/Presentation/Views/Home/HomeView.swift
 import SwiftUI
-import Lottie
 
 struct HomeView: View {
     @State var viewModel: HomeViewModel
@@ -30,10 +29,8 @@ struct HomeView: View {
 
                 Spacer()
 
-                // Lottie 캐릭터
-                LottieView(animation: .named(viewModel.lottieFileName))
-                    .playing(loopMode: .loop)
-                    .frame(width: 240, height: 240)
+                // 캐릭터
+                CharacterPlaceholderView(animationName: viewModel.lottieFileName, size: 240)
 
                 Spacer()
 

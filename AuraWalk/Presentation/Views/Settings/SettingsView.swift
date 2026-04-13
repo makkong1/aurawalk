@@ -32,7 +32,9 @@ struct SettingsView: View {
                         } else {
                             ForEach(viewModel.products, id: \.id) { product in
                                 Button("\(product.displayName) — \(product.displayPrice)") {
-                                    Task { try? await viewModel.purchase(product) }
+                                    Task { @MainActor in
+                                        try? await viewModel.purchase(product)
+                                    }
                                 }
                                 .foregroundColor(Color(hex: "#5856d6"))
                             }
@@ -43,7 +45,9 @@ struct SettingsView: View {
                 .scrollContentBackground(.hidden)
             }
             .navigationTitle("설정")
-            .task { await viewModel.onAppear() }
+            .task { @MainActor in
+                await viewModel.onAppear()
+            }
             .sheet(isPresented: $showWidgetOnboarding) {
                 WidgetOnboardingView { showWidgetOnboarding = false }
             }
