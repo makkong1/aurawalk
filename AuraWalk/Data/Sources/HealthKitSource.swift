@@ -54,9 +54,11 @@ final class HealthKitSource {
         store.execute(query)
 
         store.enableBackgroundDelivery(for: stepType, frequency: .hourly) { success, error in
+            #if DEBUG
             if !success, let error {
                 print("[HealthKitSource] Background delivery registration failed: \(error.localizedDescription)")
             }
+            #endif
         }
     }
 }

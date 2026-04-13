@@ -37,7 +37,7 @@ struct ShareCardView: View {
                         ) else { return }
                         guard let vc = UIApplication.shared.connectedScenes
                             .compactMap({ $0 as? UIWindowScene })
-                            .first?.windows.first?.rootViewController else { return }
+                            .first?.keyWindow?.rootViewController else { return }
                         engine.share(image: image, from: vc)
                     }
                 }
